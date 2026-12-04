@@ -1,0 +1,26 @@
+TRONX — Project whitepaper | Draft v1.0
+
+1. Overview
+TRONX is an independent TRC20 token on TRON Mainnet intended to support peer-to-peer token transfers. No additional utility or commercial partnerships are claimed.
+
+2. Token specifications
+Name and symbol: TRONX
+Total supply: 1,000,000
+Decimals: 18
+Contract: TQ6ZHBDLec2jpBejTH4bs5npaqc9LxxPnS
+License: MIT
+
+3. Supply and distribution
+The supplied contract initializes the entire fixed supply to the deploying address. No further minting function is present in the supplied code. No allocation or vesting program has been established.
+
+4. Technical design
+The contract implements totalSupply, balanceOf, transfer, approve, allowance and transferFrom. Delegated spending introduces approval risks. Users should verify addresses and allowances. Source verification is not an independent security audit.
+
+5. Proposed next steps
+Publish project documentation, establish a contact channel, test transfers and seek independent security review. These are proposed activities, not commitments or completed milestones.
+
+6. Risks
+TRONX is not USDT or a dollar-backed stablecoin and has no affiliation with Tether or the TRON Foundation. No guaranteed price, redemption, return, liquidity or exchange listing is claimed. Transactions can be irreversible and users may lose funds. Applicable legal and regulatory obligations must be assessed before public distribution.
+
+7. Contact
+Official domain and email are pending. Contract information is based on the supplied project screenshots and code; independently verify before publication.
